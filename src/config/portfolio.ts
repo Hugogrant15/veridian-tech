@@ -13,6 +13,8 @@ export interface ClientProject {
   location: string;
   built: string[];
   url: string | null;
+  /** Optional browser-bar label for live private platforms where `url` stays null. */
+  frameLabel?: string;
   image: string | null;
 }
 
@@ -46,5 +48,15 @@ export const CLIENT_PROJECTS: ClientProject[] = [
     // Products page, captured from the finished build (2026-11-09).
     // Products, not home, so the card does not look like the Stuzans one beside it.
     image: "/work/prinx.jpg",
+  },
+  {
+    id: "cyvino-control",
+    name: "Cyvino Energy Limited",
+    sector: "Oil and gas procurement operations",
+    location: "Port Harcourt, Lagos and Accra",
+    built: ["Custom web application", "Multi-company PO and waybill engine", "Role-based audit trail"],
+    url: null,
+    frameLabel: "Private operational platform",
+    image: "/work/cyvino-control.png",
   },
 ];

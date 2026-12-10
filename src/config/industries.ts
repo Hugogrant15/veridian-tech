@@ -24,7 +24,7 @@ export const INDUSTRIES: Industry[] = [
     seoDescription:
       "Website design for Nigerian oil and gas, procurement and supply companies: searchable product catalogues, quote requests with BOQ uploads, and pages buyers find on Google.",
     title: "Websites for oil, gas and procurement companies.",
-    sub: "We have built the websites of three procurement and supply companies serving Nigeria's oil and gas industry. Here is what we learned they need.",
+    sub: "We have built websites and custom operational software for four procurement and supply companies serving Nigeria's oil and gas industry. Here is what we learned they need.",
     needs: [
       {
         title: "A catalogue, not a brochure",
@@ -51,6 +51,6 @@ export const INDUSTRIES: Industry[] = [
         body: "Call, WhatsApp and enquiry buttons everywhere, because a buyer with an urgent requirement will not hunt for a phone number.",
       },
     ],
-    caseStudies: ["uwaoma", "stuzans", "prinx"],
+    caseStudies: ["uwaoma", "stuzans", "prinx", "cyvino-control"],
   },
 ];
