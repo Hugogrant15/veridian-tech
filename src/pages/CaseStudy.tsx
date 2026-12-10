@@ -31,16 +31,16 @@ export default function CaseStudyPage() {
     <>
       <Seo
         title={`Case study: ${project.name} | Veridian Tech`}
-        description={`How Veridian Tech designed and built the ${project.name} website: ${study.summary.charAt(0).toLowerCase()}${study.summary.slice(1)}`}
+        description={`How Veridian Tech designed and built for ${project.name}: ${study.summary.charAt(0).toLowerCase()}${study.summary.slice(1)}`}
       />
       <JsonLd data={breadcrumbs([["Work", "/work"], [project.name, path]])} />
       <PageHeader eyebrow={`Case study · ${project.sector}`} title={project.name} sub={study.summary} />
 
       <section className="mx-auto max-w-7xl px-5 pb-16 sm:px-8 lg:px-10">
         <div className="reveal">
-          <BrowserFrame label={project.url ? new URL(project.url).host : "Launching soon"}>
+          <BrowserFrame label={project.url ? new URL(project.url).host : (project.frameLabel ?? "Launching soon")}>
             {project.image && (
-              <Shot sizes="(min-width: 1280px) 1200px, 92vw" src={project.image} alt={`The ${project.name} website`} className="absolute inset-0 size-full object-cover object-top" />
+              <Shot sizes="(min-width: 1280px) 1200px, 92vw" src={project.image} alt={`${project.name}: ${project.frameLabel ?? "website preview"}`} className="absolute inset-0 size-full object-cover object-top" />
             )}
           </BrowserFrame>
         </div>

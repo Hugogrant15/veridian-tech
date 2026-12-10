@@ -1,4 +1,13 @@
 {
+  "/work/cyvino-control.png": {
+    "width": 1440,
+    "height": 900,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
   "/work/easypass.jpg": {
     "width": 1440,
     "height": 900,

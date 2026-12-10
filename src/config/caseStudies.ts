@@ -90,6 +90,40 @@ const STUDIES: CaseStudy[] = [
     ],
     services: ["websites", "seo-mobile"],
   },
+  {
+    id: "cyvino-control",
+    launched: "December 2026",
+    summary: "A multi-company operational and administrative control center for IOC purchase orders, branded A4 waybills and executive oversight.",
+    needed: [
+      "Replace scattered spreadsheets across multiple affiliated companies and different IOC reporting formats with one structured register.",
+      "Generate sequential, multi-page branded A4 waybills without manual formatting errors, and archive signed proof-of-delivery copies.",
+      "Give management live visibility into delivered versus pending PO values, executive directives and a permanent audit trail of every team action.",
+    ],
+    built: [
+      {
+        title: "Isolated multi-company workspaces",
+        body: "Each affiliated entity maintains its own IOC clients, PO register, letterhead, sequential waybill counter and team permissions, paired with a group consolidated view for leadership.",
+      },
+      {
+        title: "IOC-specific PO tracking and billing workflow",
+        body: "Tailored registers for different operator formats, per-line foreign and local cost tracking, multi-attempt rejection logs, and a gated Goods Receipt to Invoice to Payment flow.",
+      },
+      {
+        title: "Multi-page branded A4 waybill PDF engine",
+        body: "Automated sequential waybill numbering that prints directly to clean multi-page A4 PDFs with repeating headers, signature blocks, signed POD archiving and audited voiding.",
+      },
+      {
+        title: "Role-based governance, directives and alerts",
+        body: "Allowlisted staff access with forced password hygiene, live in-app notifications, scheduled operational email digests and an immutable audit log covering every change.",
+      },
+    ],
+    facts: [
+      { value: "Multi-entity", label: "isolated company workspaces" },
+      { value: "A4 PDF", label: "automated waybill engine" },
+      { value: "Dec 2026", label: "launched" },
+    ],
+    services: ["websites", "mobile-apps"],
+  },
 ];
 
 export const CASE_STUDIES = STUDIES.filter((s) => CLIENT_PROJECTS.some((p) => p.id === s.id));

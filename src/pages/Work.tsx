@@ -10,7 +10,7 @@ export default function Work() {
     <>
       <Seo
         title="Our work | Veridian Tech Innovations Ltd"
-        description="Client websites designed and built by Veridian Tech, and the products we run ourselves."
+        description="Client websites and custom operational platforms designed and built by Veridian Tech, plus the products we run ourselves."
       />
       <PageHeader
         tone="dark"
@@ -18,10 +18,10 @@ export default function Work() {
         eyebrow="Our work"
         title={
           <>
-            Websites we have <Accent tone="dark">shipped.</Accent>
+            Work we have <Accent tone="dark">shipped.</Accent>
           </>
         }
-        sub="Every project below is a real business we designed and built for. Click through to see each one live."
+        sub="Every project below is a real business we designed and built for — from public catalogues to private operational platforms."
       />
       <WorkSection showAllLink={false} heading={false} />
       <ProductsSection />
