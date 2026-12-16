@@ -44,3 +44,10 @@ documents/quotes/
 
 # Project docs: local only (this repo is public). AGENTS.md is the committed summary.
 docs/
+
+# Pro Forma & Receipt private bank details, dependencies, and real client docs
+documents/private/
+documents/proforma/node_modules/
+documents/receipt/node_modules/
+documents/invoices/
+documents/receipts/

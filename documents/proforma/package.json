@@ -1,0 +1,11 @@
+{
+  "name": "veridian-proforma",
+  "private": true,
+  "scripts": {
+    "build": "node build-proforma.js"
+  },
+  "dependencies": {
+    "docx": "^9.15.1",
+    "jszip": "^3.10.1"
+  }
+}
